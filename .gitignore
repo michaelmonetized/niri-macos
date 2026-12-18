@@ -13,5 +13,13 @@ DerivedData/
 *.swp
 *~
 
-# Logs
+# Logs & temp
 *.log
+*.tmp
+*.bak
+
+# Local env & agent workspace metadata
+.env
+.env.*
+.hustlemc/
+.uncap/

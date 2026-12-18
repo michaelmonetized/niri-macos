@@ -91,7 +91,7 @@ niri is a revolutionary Wayland compositor that reimagines tiling window managem
 
 ```bash
 # Build from source
-git clone https://github.com/yourusername/niri-macos
+git clone https://github.com/michaelmonetized/niri-macos
 cd niri-macos
 swift build -c release
 
